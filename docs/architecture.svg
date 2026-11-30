@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-label="Quernstone architecture" font-family="Georgia, 'Times New Roman', serif">
+<rect width="1200" height="640" fill="#ebe6dc"/>
+<g fill="none" stroke="#2b2a28" stroke-opacity=".07" stroke-width="2">
+<circle cx="1080" cy="560" r="60"/>
+<circle cx="1080" cy="560" r="100"/>
+<circle cx="1080" cy="560" r="140"/>
+<circle cx="1080" cy="560" r="180"/>
+<circle cx="1080" cy="560" r="220"/>
+<circle cx="1080" cy="560" r="260"/>
+<circle cx="1080" cy="560" r="300"/>
+<circle cx="1080" cy="560" r="340"/>
+<circle cx="1080" cy="560" r="380"/>
+<path d="M1140.0 560.0L1455.7 697.2"/>
+<path d="M1138.0 575.5L1407.4 789.7"/>
+<path d="M1132.0 590.0L1336.8 866.7"/>
+<path d="M1122.4 602.4L1248.7 922.7"/>
+<path d="M1110.0 612.0L1149.1 954.0"/>
+<path d="M1095.5 618.0L1044.8 958.4"/>
+<path d="M1080.0 620.0L942.8 935.7"/>
+<path d="M1064.5 618.0L850.3 887.4"/>
+<path d="M1050.0 612.0L773.3 816.8"/>
+<path d="M1037.6 602.4L717.3 728.7"/>
+<path d="M1028.0 590.0L686.0 629.1"/>
+<path d="M1022.0 575.5L681.6 524.8"/>
+<path d="M1020.0 560.0L704.3 422.8"/>
+<path d="M1022.0 544.5L752.6 330.3"/>
+<path d="M1028.0 530.0L823.2 253.3"/>
+<path d="M1037.6 517.6L911.3 197.3"/>
+<path d="M1050.0 508.0L1010.9 166.0"/>
+<path d="M1064.5 502.0L1115.2 161.6"/>
+<path d="M1080.0 500.0L1217.2 184.3"/>
+<path d="M1095.5 502.0L1309.7 232.6"/>
+<path d="M1110.0 508.0L1386.7 303.2"/>
+<path d="M1122.4 517.6L1442.7 391.3"/>
+<path d="M1132.0 530.0L1474.0 490.9"/>
+<path d="M1138.0 544.5L1478.4 595.2"/>
+</g>
+<text x="56" y="70" font-size="30" fill="#2b2a28">Quernstone</text><text x="56" y="96" font-size="15" fill="#6b655b">How a query travels from text to rows</text>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8z" fill="#2b2a28"/></marker></defs>
+<rect x="56" y="140" width="248" height="130" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="72" y="168" font-size="17" fill="#2b2a28">Parse and bind</text>
+<text x="72" y="192" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">sql/Parser, plan/Binder</text>
+<text x="72" y="211" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">unique column ids</text>
+<text x="72" y="230" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">exact types, casts</text>
+<rect x="332" y="140" width="248" height="130" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="348" y="168" font-size="17" fill="#2b2a28">Unnest</text>
+<text x="348" y="192" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">opt/Unnester</text>
+<text x="348" y="211" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">dependent joins pushed</text>
+<text x="348" y="230" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">down to the leaves</text>
+<rect x="608" y="140" width="248" height="130" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="624" y="168" font-size="17" fill="#2b2a28">Optimise</text>
+<text x="624" y="192" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">21 named rules</text>
+<text x="624" y="211" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">DPhyp join orders</text>
+<text x="624" y="230" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">memo with costs</text>
+<rect x="884" y="140" width="248" height="130" rx="3" fill="#e2bf72" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="900" y="168" font-size="17" fill="#2b2a28">Execute</text>
+<text x="900" y="192" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">exec/Engine</text>
+<text x="900" y="211" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">push pipelines, morsels</text>
+<text x="900" y="230" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">spill under a limit</text>
+<path d="M306 205.0L329 205.0" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+<path d="M582 205.0L605 205.0" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+<path d="M858 205.0L881 205.0" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+<rect x="56" y="330" width="248" height="110" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="72" y="358" font-size="17" fill="#2b2a28">Reference</text>
+<text x="72" y="382" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">ref/Reference</text>
+<text x="72" y="401" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">runs the bound plan</text>
+<text x="72" y="420" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">naively, as the judge</text>
+<path d="M180.0 272L180.0 327" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+<rect x="332" y="330" width="248" height="110" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="348" y="358" font-size="17" fill="#2b2a28">Statistics</text>
+<text x="348" y="382" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">db/StatsBuilder</text>
+<text x="348" y="401" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">sketches, histograms</text>
+<path d="M550 328L638 274" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+<rect x="608" y="330" width="248" height="110" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="624" y="358" font-size="17" fill="#2b2a28">Generated code</text>
+<text x="624" y="382" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">exec/gen/ClassFile</text>
+<text x="624" y="401" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">hidden class per</text>
+<text x="624" y="420" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">filter and projection</text>
+<rect x="884" y="330" width="248" height="110" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="900" y="358" font-size="17" fill="#2b2a28">Plan page</text>
+<text x="900" y="382" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">ui/PlanPage</text>
+<text x="900" y="401" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">time, rows, estimate</text>
+<text x="900" y="420" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">error per operator</text>
+<path d="M1008.0 272L1008.0 327" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+<path d="M826 328L914 274" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+<rect x="56" y="490" width="524" height="104" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="72" y="518" font-size="17" fill="#2b2a28">Storage</text>
+<text x="72" y="542" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">QST blocks: dictionary, RLE, delta, FOR, ALP, FSST</text>
+<text x="72" y="561" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">Parquet and CSV read and written, JSON read</text>
+<rect x="608" y="490" width="524" height="104" rx="3" fill="#f7f4ee" stroke="#2b2a28" stroke-width="1.2"/>
+<text x="624" y="518" font-size="17" fill="#2b2a28">Transactions</text>
+<text x="624" y="542" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">append-only manifest log, one framed record per commit</text>
+<text x="624" y="561" font-size="13" fill="#4a463f" font-family="ui-monospace, Menlo, monospace">snapshot isolation, delete bitmaps, time travel</text>
+<path d="M580 542L604 542" stroke="#2b2a28" stroke-width="1.6" marker-end="url(#a)" fill="none"/>
+</svg>
