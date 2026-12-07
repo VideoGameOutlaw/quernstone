@@ -39,7 +39,7 @@ java -cp out/classes quernstone.cli.Shell mydb
 ```
 
 ```sql
-CREATE TABLE loads AS SELECT * FROM read_csv('loads.csv');
+CREATE TABLE loads AS SELECT * FROM read_csv('examples/loads.csv');
 EXPLAIN ANALYZE SELECT mill, sum(kilos) FROM loads GROUP BY mill;
 .explain-html plan.html
 ```
